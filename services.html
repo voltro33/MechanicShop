@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete mechanic services by Omari. Engine repair, brakes, oil changes, AC service, and more. Competitive pricing and quality workmanship.">
+    <title>Our Services - Ilham's</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <link rel="apple-touch-icon" href="logo.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- EmailJS SDK - Load first -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- EmailJS Config - Load after SDK -->
+    <script src="emailjs-config.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.svg" alt="Ilham's Logo" class="logo-img" style="width: 40px; height: 40px; margin-right: 0.75rem;">
+                    <span class="logo-text"><span class="logo-name"><span class="logo-i">I</span>lham's</span></span>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive auto repair services with competitive pricing and quality workmanship</p>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="services-detail">
+        <div class="container">
+            <!-- Engine Services -->
+            <div class="service-detail-card" id="engine">
+                <div class="service-detail-content">
+                    <div class="service-detail-icon">🛠️</div>
+                    <h2>Engine Repair & Diagnostics</h2>
+                    <p class="service-intro">Complete engine diagnostics, repairs, and maintenance services.</p>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h4>Engine Diagnostic</h4>
+                            <p>Complete computer diagnostic scan to identify engine issues</p>
+                            <span class="price">FREE</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Timing Belt Replacement</h4>
+                            <p>Prevent costly engine damage with timely belt replacement</p>
+                            <span class="price">$199 - $399</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Head Gasket Repair</h4>
+                            <p>Professional head gasket replacement and engine block service</p>
+                            <span class="price">$599 - $999</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Engine Rebuild</h4>
+                            <p>Complete engine rebuild service for major engine issues</p>
+                            <span class="price">$1,499 - $2,999</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Spark Plug Replacement</h4>
+                            <p>Replace spark plugs to improve performance and fuel economy</p>
+                            <span class="price">$99 - $149</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Fuel System Service</h4>
+                            <p>Clean injectors, replace fuel filter, and optimize fuel delivery</p>
+                            <span class="price">$129 - $249</span>
+                        </div>
+                    </div>
+                    <div class="service-badge">
+                        <span>💡 Save up to 15% on engine services when you book online!</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brake Services -->
+            <div class="service-detail-card" id="brakes">
+                <div class="service-detail-content">
+                    <div class="service-detail-icon">🛞</div>
+                    <h2>Brake Services</h2>
+                    <p class="service-intro">Professional brake inspection, repair, and replacement services.</p>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h4>Brake Inspection</h4>
+                            <p>Complete brake system inspection and safety check</p>
+                            <span class="price">FREE</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Brake Pad Replacement (Front)</h4>
+                            <p>Quality brake pads with professional installation</p>
+                            <span class="price">$99 - $149</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Brake Pad Replacement (Rear)</h4>
+                            <p>Rear brake pad replacement with inspection</p>
+                            <span class="price">$99 - $149</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Complete Brake Job (All 4 Wheels)</h4>
+                            <p>Pads, rotors, and fluid service for complete brake system</p>
+                            <span class="price">$249 - $449</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Rotor Resurfacing</h4>
+                            <p>Machine rotors to restore smooth braking surface</p>
+                            <span class="price">$69 - $99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Brake Fluid Flush</h4>
+                            <p>Replace old brake fluid to maintain brake performance</p>
+                            <span class="price">$59 - $89</span>
+                        </div>
+                    </div>
+                    <div class="service-badge">
+                        <span>🛡️ All brake work includes 5-month warranty on parts and labor</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Oil Change -->
+            <div class="service-detail-card" id="oil">
+                <div class="service-detail-content">
+                    <div class="service-detail-icon">⚙️</div>
+                    <h2>Oil Change & Fluid Services</h2>
+                    <p class="service-intro">Quick and professional oil changes with quality filters.</p>
+                    <div class="service-items">
+                        <div class="service-item featured">
+                            <h4>Standard Oil Change</h4>
+                            <p>Conventional oil with quality filter (up to 5 quarts)</p>
+                            <span class="price">$24.99</span>
+                            <span class="badge">Most Popular</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Premium Oil Change</h4>
+                            <p>Full synthetic oil with premium filter (up to 5 quarts)</p>
+                            <span class="price">$44.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>High-Mileage Oil Change</h4>
+                            <p>Special formula for vehicles over 75,000 miles</p>
+                            <span class="price">$39.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Transmission Fluid Service</h4>
+                            <p>Drain and refill transmission fluid</p>
+                            <span class="price">$89 - $149</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Coolant Flush</h4>
+                            <p>Complete cooling system flush and refill</p>
+                            <span class="price">$69 - $99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Power Steering Fluid</h4>
+                            <p>Power steering fluid replacement</p>
+                            <span class="price">$59 - $89</span>
+                        </div>
+                    </div>
+                    <div class="service-badge">
+                        <span>⚡ In and out in 30 minutes or less! Walk-ins welcome.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Electrical Services -->
+            <div class="service-detail-card" id="electrical">
+                <div class="service-detail-content">
+                    <div class="service-detail-icon">🔋</div>
+                    <h2>Battery & Electrical Services</h2>
+                    <p class="service-intro">Expert battery and electrical diagnostics and repair services.</p>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h4>Battery Testing</h4>
+                            <p>Free battery and charging system test</p>
+                            <span class="price">FREE</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Battery Replacement</h4>
+                            <p>Quality battery with installation and old battery disposal</p>
+                            <span class="price">$99 - $179</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Alternator Repair/Replacement</h4>
+                            <p>Diagnose and repair charging system issues</p>
+                            <span class="price">$199 - $399</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Starter Replacement</h4>
+                            <p>Professional starter motor replacement</p>
+                            <span class="price">$179 - $329</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Electrical Diagnostics</h4>
+                            <p>Complete electrical system troubleshooting</p>
+                            <span class="price">$69 - $129</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Fuse & Relay Replacement</h4>
+                            <p>Replace blown fuses and faulty relays</p>
+                            <span class="price">$39 - $69</span>
+                        </div>
+                    </div>
+                    <div class="service-badge">
+                        <span>🔌 Free battery testing with any electrical service</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AC Services -->
+            <div class="service-detail-card" id="ac">
+                <div class="service-detail-content">
+                    <div class="service-detail-icon">❄️</div>
+                    <h2>AC & Heating Services</h2>
+                    <p class="service-intro">Complete AC and heating system services and repairs.</p>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h4>AC System Diagnostic</h4>
+                            <p>Complete AC system inspection and leak detection</p>
+                            <span class="price">$59.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>AC Recharge</h4>
+                            <p>Recharge refrigerant and restore cooling performance</p>
+                            <span class="price">$79 - $119</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>AC Compressor Replacement</h4>
+                            <p>Replace faulty AC compressor with new unit</p>
+                            <span class="price">$329 - $599</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Heater Core Replacement</h4>
+                            <p>Replace leaking heater core to restore heat</p>
+                            <span class="price">$249 - $449</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Blower Motor Replacement</h4>
+                            <p>Replace faulty blower motor for proper air circulation</p>
+                            <span class="price">$129 - $249</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>AC System Flush</h4>
+                            <p>Complete AC system cleaning and flush service</p>
+                            <span class="price">$99 - $179</span>
+                        </div>
+                    </div>
+                    <div class="service-badge">
+                        <span>❄️ AC recharge special: $79 (reg. $119) - Limited time offer!</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tire Services -->
+            <div class="service-detail-card" id="tires">
+                <div class="service-detail-content">
+                    <div class="service-detail-icon">🚗</div>
+                    <h2>Tire Services</h2>
+                    <p class="service-intro">Tire rotation, balancing, alignment, and replacement services.</p>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h4>Tire Rotation</h4>
+                            <p>Rotate tires for even wear and extended tire life</p>
+                            <span class="price">$24.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Tire Balancing</h4>
+                            <p>Balance all four tires for smooth ride</p>
+                            <span class="price">$39.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Wheel Alignment</h4>
+                            <p>Front-end alignment to prevent uneven tire wear</p>
+                            <span class="price">$59.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>4-Wheel Alignment</h4>
+                            <p>Complete alignment for all four wheels</p>
+                            <span class="price">$89.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Tire Replacement (per tire)</h4>
+                            <p>Quality tires with professional installation and balancing</p>
+                            <span class="price">$69 - $149</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Tire Repair (Patch/Plug)</h4>
+                            <p>Professional tire repair for punctures and leaks</p>
+                            <span class="price">$15.99</span>
+                        </div>
+                    </div>
+                    <div class="service-badge">
+                        <span>🎯 Free tire inspection with any tire service</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Services -->
+            <div class="service-detail-card" id="additional">
+                <div class="service-detail-content">
+                    <div class="service-detail-icon">🔧</div>
+                    <h2>Additional Services</h2>
+                    <p class="service-intro">Additional auto care services for your vehicle.</p>
+                    <div class="service-items">
+                        <div class="service-item">
+                            <h4>Transmission Service</h4>
+                            <p>Transmission fluid change and filter replacement</p>
+                            <span class="price">$99 - $179</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Transmission Repair</h4>
+                            <p>Complete transmission diagnostics and repair</p>
+                            <span class="price">$399 - $1,999</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Suspension Repair</h4>
+                            <p>Shock/strut replacement and suspension system service</p>
+                            <span class="price">$199 - $549</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Exhaust System Repair</h4>
+                            <p>Muffler, catalytic converter, and exhaust pipe service</p>
+                            <span class="price">$129 - $499</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Radiator Service</h4>
+                            <p>Radiator repair, replacement, and cooling system service</p>
+                            <span class="price">$199 - $399</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Pre-Purchase Inspection</h4>
+                            <p>Complete vehicle inspection before you buy</p>
+                            <span class="price">$99.99</span>
+                        </div>
+                        <div class="service-item">
+                            <h4>Tune-Up Service</h4>
+                            <p>Complete tune-up: plugs, filters, fluids, and inspection</p>
+                            <span class="price">$129 - $249</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Note -->
+    <section class="pricing-note">
+        <div class="container">
+            <div class="note-card">
+                <h3>💡 About Our Pricing</h3>
+                <p>All prices are estimates and may vary based on your vehicle's make, model, and year. We provide detailed quotes before any work begins. Labor rates are competitive, and we use quality parts that come with warranties. Contact us for a free, no-obligation estimate!</p>
+                <a href="contact.html" class="btn btn-primary">Get Your Free Estimate</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Schedule Your Service?</h2>
+                <p>Contact us today for a free estimate. We're here to help keep your vehicle running smoothly.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-large" id="quickQuoteBtn">Get Free Estimate</a>
+                    <a href="tel:+19046672086" class="btn btn-secondary btn-large">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><span class="logo-name"><span class="logo-i">I</span>lham's</span></h3>
+                    <p>Your trusted local mechanic for quality auto repair services. Honest, reliable, and affordable.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📞 (904) 667-2086</li>
+                        <li>✉️ Guliomari97@gmail.com</li>
+                        <li>📍 5023 Bowden Rd, Jacksonville FL 32246</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Business Hours</h4>
+                    <ul>
+                        <li>Monday - Saturday: 9:00 AM - 6:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span class="logo-name"><span class="logo-i">I</span>lham's</span>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick Quote Modal -->
+    <div class="modal-overlay" id="quoteModal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2>Get a Quick Quote</h2>
+            <p class="modal-subtitle">Select your service needs and get an instant estimate</p>
+            <form class="quote-form" id="quoteForm">
+                <div class="form-group">
+                    <label>Select Services Needed:</label>
+                    <div class="service-checkboxes">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="oil-change" data-price="30">
+                            <span>Oil Change - $24.99</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="brakes" data-price="125">
+                            <span>Brake Service - $99-$149</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="engine" data-price="0">
+                            <span>Engine Diagnostic - FREE</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="ac" data-price="100">
+                            <span>AC Service - $79-$119</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="battery" data-price="140">
+                            <span>Battery Replacement - $99-$179</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="tires" data-price="80">
+                            <span>Tire Service - $25-$150</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="quote-result">
+                    <div class="quote-estimate">
+                        <strong>Estimated Total:</strong>
+                        <span class="quote-price" id="quotePrice">$0.00</span>
+                    </div>
+                    <p class="quote-note">* Final price may vary based on vehicle make/model and specific needs</p>
+                </div>
+                <div class="form-group">
+                    <label for="quoteName">Your Name *</label>
+                    <input type="text" id="quoteName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="quotePhone">Phone Number *</label>
+                    <input type="tel" id="quotePhone" name="phone" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">Request Detailed Quote</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

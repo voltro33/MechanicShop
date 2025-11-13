@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional mechanic services by Omari. Quality auto repair, fair prices, and honest service for all your vehicle needs.">
+    <title>Ilham's - Expert Mechanic Services</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+    <link rel="apple-touch-icon" href="logo.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- EmailJS SDK - Load first -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- EmailJS Config - Load after SDK -->
+    <script src="emailjs-config.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.svg" alt="Ilham's Logo" class="logo-img" style="width: 40px; height: 40px; margin-right: 0.75rem;">
+                    <span class="logo-text"><span class="logo-name"><span class="logo-i">I</span>lham's</span></span>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Expert Auto Repair You Can Trust</h1>
+                <p class="hero-subtitle">Honest service, quality workmanship, and fair prices. Your vehicle is in good hands with Omari.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary" id="quickQuoteBtn">Get a Quote</a>
+                    <a href="services.html" class="btn btn-secondary">Our Services</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span>Free Estimates</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span>Same-Day Service</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span>5-Month Warranty</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="services-preview">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive auto repair services for all makes and models</p>
+            <div class="image-gallery" style="margin-bottom: 3rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+                <div class="gallery-item">
+                    <img src="images/logos.jpg" alt="Ilham's professional auto repair shop - brands" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/alignment.jpeg" alt="Expert wheel alignment service" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/oilChange.jpeg" alt="Professional oil change service" loading="lazy">
+                </div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Engine Repair</h3>
+                    <p>Complete engine diagnostics, repairs, and maintenance to keep your vehicle running smoothly.</p>
+                    <a href="services.html#engine" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛞</div>
+                    <h3>Brake Services</h3>
+                    <p>Brake inspection, pad replacement, rotor resurfacing, and complete brake system repairs.</p>
+                    <a href="services.html#brakes" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Oil Changes</h3>
+                    <p>Quick and professional oil changes with quality filters. Keep your engine protected.</p>
+                    <a href="services.html#oil" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔋</div>
+                    <h3>Battery & Electrical</h3>
+                    <p>Battery testing, replacement, alternator repair, and complete electrical system diagnostics.</p>
+                    <a href="services.html#electrical" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">❄️</div>
+                    <h3>AC & Heating</h3>
+                    <p>AC recharge, compressor repair, heater core replacement, and climate control system service.</p>
+                    <a href="services.html#ac" class="service-link">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Tire Services</h3>
+                    <p>Tire rotation, balancing, alignment, and replacement. We carry quality brands at great prices.</p>
+                    <a href="services.html#tires" class="service-link">Learn More →</a>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="services.html" class="btn btn-primary">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose <span class="logo-name"><span class="logo-i">I</span>lham's</span>?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-number">01</div>
+                    <h3>15 Years Experience</h3>
+                    <p>Expert service for all makes and models.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">02</div>
+                    <h3>Honest & Transparent</h3>
+                    <p>No hidden fees. Clear estimates every time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">03</div>
+                    <h3>Quality Parts</h3>
+                    <p>Premium parts with 5-month warranty.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">04</div>
+                    <h3>Fair Pricing</h3>
+                    <p>Competitive rates without cutting corners.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">05</div>
+                    <h3>Fast Service</h3>
+                    <p>Most repairs completed same-day.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">06</div>
+                    <h3>Customer First</h3>
+                    <p>Your satisfaction is our priority.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonials-slider">
+                <button class="slider-btn slider-btn-prev" aria-label="Previous testimonial">‹</button>
+                <div class="testimonials-track">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Omari saved me hundreds of dollars! He diagnosed my car's issue quickly and explained everything in plain English. Honest, professional, and reasonably priced. I'll never go anywhere else."</p>
+                        <div class="testimonial-author">
+                            <strong>Sarah Johnson</strong>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Best mechanic in town! Fixed my transmission issue that two other shops couldn't figure out. The work was done on time and the price was fair. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <strong>Michael Chen</strong>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"I've been bringing my cars to Omari for 5 years. He's always honest about what needs to be fixed and what can wait. His prices are great and the work is top-notch. Trustworthy mechanic!"</p>
+                        <div class="testimonial-author">
+                            <strong>David Martinez</strong>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Outstanding service! Omari went above and beyond to fix my car's electrical issue. He even called me the next day to make sure everything was still working perfectly. That's customer service!"</p>
+                        <div class="testimonial-author">
+                            <strong>Emily Rodriguez</strong>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Fast, reliable, and affordable. Got my brake pads replaced in under an hour. The quality of work is excellent and the price was exactly what he quoted. No surprises!"</p>
+                        <div class="testimonial-author">
+                            <strong>James Wilson</strong>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn slider-btn-next" aria-label="Next testimonial">›</button>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Get Your Vehicle Fixed?</h2>
+                <p>Contact us today for a free estimate. We're here to help keep your vehicle running smoothly.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">Get Free Estimate</a>
+                    <a href="tel:+19046672086" class="btn btn-secondary btn-large">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><span class="logo-name"><span class="logo-i">I</span>lham's</span></h3>
+                    <p>Your trusted local mechanic for quality auto repair services. Honest, reliable, and affordable.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📞 (904) 667-2086</li>
+                        <li>✉️ Guliomari97@gmail.com</li>
+                        <li>📍 5023 Bowden Rd, Jacksonville FL 32246</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Business Hours</h4>
+                    <ul>
+                        <li>Monday - Saturday: 9:00 AM - 6:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 <span class="logo-name"><span class="logo-i">I</span>lham's</span>. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick Quote Modal -->
+    <div class="modal-overlay" id="quoteModal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <h2>Get a Quick Quote</h2>
+            <p class="modal-subtitle">Select your service needs and get an instant estimate</p>
+            <form class="quote-form" id="quoteForm">
+                <div class="form-group">
+                    <label>Select Services Needed:</label>
+                    <div class="service-checkboxes">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="oil-change" data-price="30">
+                            <span>Oil Change - $29.99</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="brakes" data-price="200">
+                            <span>Brake Service - $149-$249</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="engine" data-price="300">
+                            <span>Engine Diagnostic - $89.99</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="ac" data-price="125">
+                            <span>AC Service - $99-$149</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="battery" data-price="150">
+                            <span>Battery Replacement - $129-$249</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="services" value="tires" data-price="100">
+                            <span>Tire Service - $30-$200</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="quote-result">
+                    <div class="quote-estimate">
+                        <strong>Estimated Total:</strong>
+                        <span class="quote-price" id="quotePrice">$0.00</span>
+                    </div>
+                    <p class="quote-note">* Final price may vary based on vehicle make/model and specific needs</p>
+                </div>
+                <div class="form-group">
+                    <label for="quoteName">Your Name *</label>
+                    <input type="text" id="quoteName" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="quotePhone">Phone Number *</label>
+                    <input type="tel" id="quotePhone" name="phone" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">Request Detailed Quote</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
