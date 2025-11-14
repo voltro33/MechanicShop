@@ -98,7 +98,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Contact Form Handling with EmailJS
     const contactForm = document.getElementById('contactForm');
     if (contactForm) {
         contactForm.addEventListener('submit', function(e) {
@@ -108,7 +107,6 @@ document.addEventListener('DOMContentLoaded', function() {
             const formData = new FormData(contactForm);
             const submitButton = contactForm.querySelector('button[type="submit"]');
             
-            // Get form values
             const name = formData.get('name');
             const email = formData.get('email');
             const phone = formData.get('phone');
@@ -116,14 +114,12 @@ document.addEventListener('DOMContentLoaded', function() {
             const service = formData.get('service') || 'Not specified';
             const message = formData.get('message');
 
-            // Basic validation
             if (!name || !email || !phone || !message) {
                 SoundManager.playError();
                 showFormMessage('Please fill in all required fields.', 'error');
                 return;
             }
 
-            // Email validation
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             if (!emailRegex.test(email)) {
                 SoundManager.playError();
@@ -131,7 +127,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            // Phone validation (basic)
             const phoneRegex = /^[\d\s\-\(\)]+$/;
             if (!phoneRegex.test(phone) || phone.replace(/\D/g, '').length < 10) {
                 SoundManager.playError();
@@ -157,7 +152,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            // Prepare email template parameters for business owner (form submission)
             const ownerTemplateParams = {
                 from_name: name,
                 from_email: email,
@@ -165,10 +159,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 vehicle: vehicle,
                 service: service,
                 message: message,
-                reply_to: email // This allows you to reply directly to the customer
+                reply_to: email
             };
 
-            // Prepare email template parameters for customer (auto-reply)
             const autoReplyParams = {
                 to_name: name,
                 to_email: email,
@@ -179,7 +172,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 message: message
             };
 
-            // Send emails using EmailJS
             if (typeof emailjs === 'undefined') {
                 console.error('EmailJS SDK not loaded');
                 showFormMessage('Email service is not available. Please contact us directly.', 'error');
@@ -190,7 +182,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            // Ensure EmailJS is initialized
             if (!emailjs.init) {
                 console.error('EmailJS init function not available');
                 showFormMessage('Email service initialization error. Please refresh the page and try again.', 'error');
@@ -201,7 +192,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            // Re-initialize if needed (in case it wasn't initialized earlier)
             try {
                 emailjs.init(EMAILJS_CONFIG.PUBLIC_KEY);
             } catch (e) {
